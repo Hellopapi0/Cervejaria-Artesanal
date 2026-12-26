@@ -1,0 +1,12 @@
+Fotos gratuitas do Unsplash (https://unsplash.com/license): uso livre, inclusive comercial.
+Troque pelas fotos reais do negócio antes de publicar.
+Template UPW-TAIPA-B5H7 · licença __UPW_LICENCA__
+A ilustração do malte e o mapa são SVG desenhados na própria página.
+
+img/torneiras.webp  ←  https://unsplash.com/photos/1763626343502-b0b1f26b43d4 (1600×1066)
+img/torneiras-foco.webp  ←  https://unsplash.com/photos/1777558578181-a3f56ba8f0e2 (1600×2400)
+img/salao.webp  ←  https://unsplash.com/photos/1779591211763-7a54431e16ab (1600×1066)
+img/balcao.webp  ←  https://unsplash.com/photos/1778794944415-1656a72993c6 (1600×1200)
+img/degustacao.webp  ←  https://unsplash.com/photos/1584225064536-d0fbc0a10f18 (recortada: 1600×768)
+img/tanques.webp  ←  https://unsplash.com/photos/1651475828382-1ffeea47739b (1600×2134)
+img/fermentador.webp  ←  https://unsplash.com/photos/1545287072-469f3761413c (recortada: 1600×1656)

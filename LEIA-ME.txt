@@ -1,0 +1,36 @@
+TAIPA · CERVEJARIA ARTESANAL E TAPROOM — como usar esta página
+Template UPW-TAIPA-B5H7 · licença __UPW_LICENCA__ · © 2026 Upward Academy
+
+1. ABRIR: dê dois cliques em index.html. Funciona sem instalar nada.
+2. WHATSAPP E TELEFONE: abra js/main.js e troque o número em NEGOCIO.whatsapp (só números, com 55 e DDD).
+   O mesmo número vira o link dos botões "Ligar" (atributo data-ligar).
+   As mensagens de cada botão de WhatsApp estão no próprio index.html, no atributo data-whatsapp.
+   O número escrito por extenso aparece na seção "Onde fica" e no rodapé: troque lá também.
+3. O QUADRO DE TORNEIRAS (topo da página): cada torneira é um <li class="torneira"> no index.html.
+   - O texto que aparece no quadro fica dentro do botão (nome, estilo, ABV e IBU).
+   - Os dados que vão para o copo ficam nos atributos do botão: data-num, data-nome, data-estilo,
+     data-abv, data-ibu, data-nota, data-cor (cor da cerveja), data-espuma (cor da espuma)
+     e data-turva="1" para cervejas turvas (Weiss, NEIPA, Saison).
+   - A bolinha de cor usa --cor no style do <li>. Use a mesma cor de data-cor.
+   - Os selos "Nova" e "Último barril" são <span class="selo selo--nova"> e <span class="selo selo--ultimo">.
+   - No celular o quadro mostra 6 torneiras e o botão "Ver as 10 torneiras" abre o resto.
+   - Enquanto ninguém mexe, o quadro serve uma torneira de cada vez. Ao passar o mouse ou tocar,
+     a pessoa assume e o ciclo para.
+4. AVISOS OBRIGATÓRIOS (cerveja): "Beba com moderação.", "Venda proibida para menores de 18 anos."
+   e "Se beber, não dirija." aparecem no pé do quadro e no rodapé. Não remova.
+   Não associe a cerveja a direção, sucesso, sexo, esporte ou saúde, e não mostre o consumo como desafio.
+5. PREÇOS: quadro, tour, cardápio, growler, clube e eventos têm valores de exemplo. Ajuste antes de publicar.
+6. HORÁRIO: troque em NEGOCIO.horario (js/main.js), na lista da seção "Onde fica" e no rodapé.
+   O topo mostra sozinho "aberto hoje das 17h à 0h" (ou "fechado hoje") e a data do quadro.
+7. CARDÁPIO: são três listas <ul class="pratos"> (petiscos, burgers, sem álcool) no index.html.
+8. MALTE: a ilustração dos grãos (etapa 01 da cervejaria) é um SVG dentro do index.html, sem foto.
+9. MAPA: é uma ilustração em SVG no index.html (ruas, metrô e o pino). O botão "Abrir no mapa" leva
+   ao Google Maps: troque o endereço no link.
+10. CORES E FONTES: no começo de css/estilo.css (bloco :root). O acento é --malte e a secundária é --cobre.
+    Fontes: Archivo (títulos, com larguras condensada e expandida), Instrument Sans (texto)
+    e IBM Plex Mono (ABV, IBU, horários), do Google Fonts.
+11. FOTOS: ficam em img/. Para trocar, salve a sua com o mesmo nome (ex.: img/salao.webp e img/salao-800.webp).
+    Use fotos reais da sua cervejaria sempre que puder, sem rótulos de outras marcas.
+12. PUBLICAR: envie a pasta inteira para a sua hospedagem (Hostinger, Netlify, Vercel...).
+
+Criada por Upward Academy · https://app.upwardacademy.com.br/app/templates
